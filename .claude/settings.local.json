@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"node --version; npm --version\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -Command \"cd ''C:\\\\Users\\\\mblue\\\\projects\\\\bist-tracker\\\\frontend''; npm install -D tailwindcss @tailwindcss/vite --legacy-peer-deps\")",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(curl -s \"http://localhost:8000/api/stocks?limit=3\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -Command \"pip install xgboost scikit-learn 2>&1 | Select-String ''Successfully|already''\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -Command \"cd ''C:\\\\Users\\\\mblue\\\\projects\\\\bist-tracker\\\\backend''; python -c ''from analysis.ml_model import predict_ml_score, load_model, MODEL_PATH; print\\(\"\"OK\"\", MODEL_PATH\\)''\")"
+    ]
+  }
+}

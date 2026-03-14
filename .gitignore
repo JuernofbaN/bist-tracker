@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Model dosyası (büyük, yeniden eğitilir)
+backend/model/xgboost.pkl
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Ortam değişkenleri
+.env
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
